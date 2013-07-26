@@ -19,25 +19,21 @@ The category file is used to provide category information.  Categories are typic
 #### Example:
 The following example consists of 3 categories: 1 root category and 2 child categories of the root.
 
+```
 cat1, name, Root Category
 cat2, name, Child 1
 cat2, parent, cat1
 cat3, name, Child 2
 cat3, parent, cat1
-
-##### Alternatively the data can be specified using a more traditional CSV format
-
-cat1, Root Category, 
-cat2, Child 1, cat1
-cat3, Child 2, cat2
-
+```
 
 ### Products file
-The product file is used to provide product information to the EquiX system.  Product information consists of detailed properties or attributes about the product including which category (from the category file) the product belongs to.  Typical properties for a product include name, category, price, width, height, depth, weight, etc.  The properties that make sense for a product vary from category to category.  When providing properties for a product only include the properties that make sense for the product's type.
+The products file is used to provide product information to the EquiX system.  Product information consists of detailed properties or attributes about the product including which category (from the category file) the product belongs to.  Typical properties for a product include name, category, price, width, height, depth, weight, etc.  The properties that make sense for a product vary from category to category.  When providing properties for a product only include the properties that make sense for the product's type.
 
 #### Example:
-The following example consists of 2 products: one for each of the child categories from the above example.  Note that the properties specified for the two products are different because they belong to different categories and different properties are required to adequately describe the products.
+The following example consists of 2 products: one for each of the child categories from the above categories files example.  Note that the properties specified for the two products are different because they belong to different categories and different properties are required to adequately describe the products.
 
+```
 product1, name, Gas Range
 product1, category, cat1
 product1, price, 17.34
@@ -50,3 +46,4 @@ product2, category, cat2
 product2, material, wood
 product2, seat height, 24"
 product2, description, Swivel seat with back
+```
