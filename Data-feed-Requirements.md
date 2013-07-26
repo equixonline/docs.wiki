@@ -5,13 +5,13 @@ Vendor category and product information is imported into the EquiX system using 
 Only 3 types of property value data are currently supported: string, integer, and decimal.  The integer and decimal types additionally support the specification of a units designator (i.e. inches, pounds, MHz, etc.)
 
 #### String
-String data consists of an arbitrary sequence of characters.  Full-text searches are typically applied to this type of data
+String data consists of an arbitrary sequence of characters.  Full-text searches are typically applied to this type of data.
 
 #### Integer
-Integer data represents whole, non-fractional data.  Integer data can be either positive or negative.  A unit designator can also accompany integer data (i.e. 10", 10ft, 10lb, etc.)  The system automatically recognizes standard unit names and abbreviations 
+Integer data represents whole, non-fractional data.  Integer data can be either positive or negative.  A unit designator can also accompany integer data (i.e. 10", 10ft, 10lb, etc.)  The system automatically recognizes standard unit names and abbreviations.  When searching integer values the system is able to intelligently perform comparisons such as equality, greater than, less than, etc.
 
 #### Decimal
-Decimal data represents fractional data where the denominator is expressed as a whole number and the numerator is expressed by figures placed to the right of a decimal point -- i.e. 5.5, 2.35, 3.141592, etc.  Decimal data can be either positive or negative.  A unit designator can also accompany decimal data (i.e. 10.25", 55.25lbs, 3.7GHz, etc.)  The system automatically recognizes standard unit names and abbreviations 
+Decimal data represents fractional data where the denominator is expressed as a whole number and the numerator is expressed by figures placed to the right of a decimal point -- i.e. 5.5, 2.35, 3.141592, etc.  Decimal data can be either positive or negative.  A unit designator can also accompany decimal data (i.e. 10.25", 55.25lbs, 3.7GHz, etc.)  The system automatically recognizes standard unit names and abbreviations.  When searching integer values the system is able to intelligently perform comparisons such as equality, greater than, less than, etc.
 
 ### Category file
 The category file is used to provide category information.  Categories are typically arranged into a parent/child tree structure.  The typical information specified for a category is its name and parent-category.  If a category doesn't have parent category (i.e. it's a 'root' category) that no parent-category property is specified.
