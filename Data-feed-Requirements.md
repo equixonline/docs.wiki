@@ -1,1 +1,51 @@
-Welcome to the EquiX Data-feed Requirements Documentation Wiki!
+### Overview
+Vendor category and product information is imported into the EquiX system using normal flat text files.  Two types of files are supported: category and product.  The preferred format for these two files is identical and consists of a simple delimited file (CSV) of 3 columns: product/category unique identifier, property identifier, and property value.
+
+### Data Types
+Only 3 types of data are currently supported: string, integer, and decimal.  The integer and decimal types additional support the specification of a units designator (i.e. inches, pounds, MHz, etc.)
+
+#### String
+String data consists of an arbitrary sequence of characters.  Full-text searches are typically applied to this type of data
+
+#### Integer
+Integer data represents whole, non-fractional data.  Integer data can be either positive or negative.  Integer data can also 
+
+#### Decimal
+
+### Category file
+The category file is used to provide category information.  Categories are typically arranged into a parent/child tree structure.  The typical information specified for a category is its name and parent-category.  If a category doesn't have parent category (i.e. it's a 'root' category) that no parent-category property is specified.
+
+#### Example:
+The following example consists of 3 categories: 1 root category and 2 child categories of the root.
+
+cat1, name, Root Category
+cat2, name, Child 1
+cat2, parent, cat1
+cat3, name, Child 2
+cat3, parent, cat1
+
+##### Alternatively the data can be specified using a more traditional CSV format
+
+cat1, Root Category, 
+cat2, Child 1, cat1
+cat3, Child 2, cat2
+
+
+### Products file
+The product file is used to provide product information to the EquiX system.  Product information consists of detailed properties or attributes about the product including which category (from the category file) the product belongs to.  Typical properties for a product include name, category, price, width, height, depth, weight, etc.  The properties that make sense for a product vary from category to category.  When providing properties for a product only include the properties that make sense for the product's type.
+
+#### Example:
+The following example consists of 2 products: one for each of the child categories from the above example.  Note that the properties specified for the two products are different because they belong to different categories and different properties are required to adequately describe the products.
+
+product1, name, Gas Range
+product1, category, cat1
+product1, price, 17.34
+product1, btu, 25000
+product1, width, 30"
+product1, height, 36"
+product1, depth, 24"
+product2, name, Bar Stool
+product2, category, cat2
+product2, material, wood
+product2, seat height, 24"
+product2, description, Swivel seat with back
