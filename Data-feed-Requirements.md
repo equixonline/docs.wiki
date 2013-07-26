@@ -8,9 +8,10 @@ Only 3 types of data are currently supported: string, integer, and decimal.  The
 String data consists of an arbitrary sequence of characters.  Full-text searches are typically applied to this type of data
 
 #### Integer
-Integer data represents whole, non-fractional data.  Integer data can be either positive or negative.  Integer data can also 
+Integer data represents whole, non-fractional data.  Integer data can be either positive or negative.  A unit designator can also accompany integer data (i.e. 10", 10ft, 10lb, etc.)  The system automatically recognizes standard unit names and abbreviations 
 
 #### Decimal
+Decimal data represents fractional data where the denominator is expressed as a whole number and the numerator is expressed by figures placed to the right of a decimal point -- i.e. 5.5, 2.35, 3.141592, etc.  Decimal data can be either positive or negative.  A unit designator can also accompany decimal data (i.e. 10.25", 55.25lbs, 3.7GHz, etc.)  The system automatically recognizes standard unit names and abbreviations 
 
 ### Category file
 The category file is used to provide category information.  Categories are typically arranged into a parent/child tree structure.  The typical information specified for a category is its name and parent-category.  If a category doesn't have parent category (i.e. it's a 'root' category) that no parent-category property is specified.
