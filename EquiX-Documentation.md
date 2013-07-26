@@ -1,1 +1,0 @@
-Welcome to the EquiX Documentation Wiki!
