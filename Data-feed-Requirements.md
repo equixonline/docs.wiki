@@ -14,7 +14,7 @@ Integer data represents whole, non-fractional data.  Integer data can be either 
 Decimal data represents fractional data where the denominator is expressed as a whole number and the numerator is expressed by figures placed to the right of a decimal point -- i.e. 5.5, 2.35, 3.141592, etc.  Decimal data can be either positive or negative.  A unit designator can also accompany decimal data (i.e. 10.25", 55.25lbs, 3.7GHz, etc.)  The system automatically recognizes standard unit names and abbreviations.  When searching integer values the system is able to intelligently perform comparisons such as equality, greater than, less than, etc.
 
 ### Category file
-The category file is used to provide category information.  Categories are typically arranged into a parent/child tree structure.  The typical information specified for a category is its name and parent-category.  If a category doesn't have parent category (i.e. it's a 'root' category) that no parent-category property is specified.
+The category file is used to provide category information.  Categories are typically arranged into a parent/child tree structure.  The typical information specified for a category is its name and parent-category.  If a category doesn't have parent category (i.e. it's a 'root' category) then no parent-category property is specified.
 
 #### Example:
 The following example consists of 3 categories: 1 root category and 2 child categories of the root.
