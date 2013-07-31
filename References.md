@@ -1,7 +1,7 @@
 ### Technology
 
 * [Protege](http://protege.stanford.edu/) - tool used for creating and editing OWL ontologies
-* [Apache Jena](http://jena.apache.org/)
+* [Apache Jena](http://jena.apache.org/) - Java based RDF triple store, SPARQL engine, and reasoner
 
 ### Tutorials and Primers
 
