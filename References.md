@@ -2,6 +2,7 @@
 
 * [Protege](http://protege.stanford.edu/) - tool used for creating and editing OWL ontologies
 * [Apache Jena](http://jena.apache.org/) - Java based RDF triple store, SPARQL engine, and reasoner
+* [Fuseki (subproject of Apache Jena)](http://jena.apache.org/documentation/serving_data/index.html) - HTTP endpoint (server) for Jena; how the Django web-server interacts with the triple store DB
 
 ### Tutorials and Primers
 
