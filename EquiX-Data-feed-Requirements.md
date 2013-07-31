@@ -2,7 +2,7 @@
 Vendor category and product information is imported into the EquiX system using normal flat text files.  Two types of files are supported: category and product.  The preferred format for these two files is identical and consists of a simple delimited file (CSV) of 3 columns: product/category unique identifier, property identifier, and property value.
 
 ### Property Value Data Types
-Only 3 types of property value data are currently supported: string, integer, and decimal.  The integer and decimal types additionally support the specification of a units designator (i.e. inches, pounds, MHz, etc.)
+4 types of property values are currently supported: string, integer, decimal, and boolean.  The integer and decimal types additionally support the specification of a units designator (i.e. inches, pounds, MHz, etc.)
 
 #### String
 String data consists of an arbitrary sequence of characters.  Full-text searches are typically applied to this type of data.
