@@ -8,3 +8,4 @@
 
 * [Protege OWL Tutorial](http://owl.cs.manchester.ac.uk/tutorials/protegeowltutorial/resources/ProtegeOWLTutorialP4_v1_3.pdf)
 * [Ontology Development 101](http://protege.stanford.edu/publications/ontology_development/ontology101.pdf)
+* [Description Logics (DL) Primer](http://arxiv.org/pdf/1201.4089v3.pdf)
