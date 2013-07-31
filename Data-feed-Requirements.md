@@ -8,7 +8,7 @@ Vendor category and product information is imported into the EquiX system using 
 String data consists of an arbitrary sequence of characters.  Full-text searches are typically applied to this type of data.
 
 #### Integer
-Integer data represents whole, non-fractional data.  Integer data can be either positive or negative.  A unit designator can also accompany integer data (i.e. 10", 10ft, 10lb, etc.)  The system automatically recognizes standard unit names and abbreviations.  When searching integer values the system is able to intelligently perform comparisons such as equality, greater than, less than, etc.
+Integer data represents whole, non-fractional data.  Integer data can be either positive or negative.  A unit designator can also accompany integer data (i.e. 10", 10ft, 10lb, etc.)  The system automatically recognizes standard unit names and abbreviations.  When searching decimal values the system is able to intelligently perform comparisons such as equality, greater than, less than, etc.
 
 #### Decimal
 Decimal data represents fractional data where the denominator is expressed as a whole number and the numerator is expressed by digits placed to the right of a decimal point -- i.e. 5.5, 2.35, 3.141592, etc.  Decimal data can be either positive or negative.  A unit designator can also accompany decimal data (i.e. 10.25", 55.25lbs, 3.7GHz, etc.)  The system automatically recognizes standard unit names and abbreviations.  When searching integer values the system is able to intelligently perform comparisons such as equality, greater than, less than, etc.
