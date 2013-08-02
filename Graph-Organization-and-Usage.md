@@ -1,4 +1,4 @@
-EquiX storage is separated into 4 separate graphs by vendor -- each vendor contributes 4 graphs to the triplestore.
+EquiX storage is separated into 4 graphs for each vendor -- each vendor contributes 4 graphs to the triple-store.
 
 The graphs are: 
 
