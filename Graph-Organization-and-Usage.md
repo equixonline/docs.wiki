@@ -1,4 +1,6 @@
-EquiX storage is separated into 4 separate graphs
+EquiX storage is separated into 4 separate graphs by vendor -- each vendor contributes 4 graphs to the triplestore.
+
+The graphs are: 
 
 * Asserted (raw or asrt)
 * Ontology (ont)
@@ -15,4 +17,4 @@ The Ontology graph stores derived category and product-to-category mappings.
 The Mappings graph stores equivalence relations between EquiX standard ontologies and vendors proprietary organizations.  The primary mappings are between categories and properties.
 
 ### Inferred Graph
-The Inferred graph is an aggregation of the other graphs alone with additional inferred information from the OWL reasoner. 
+The Inferred graph is an aggregation of the other graphs alone with additional inferred information from the OWL reasoner.  The inferred graph literally has everything about a vendor
