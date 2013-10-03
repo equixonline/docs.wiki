@@ -31,7 +31,10 @@ cat3, parent, cat1
 ```
 
 ### Products file
-The products file is used to provide product information to the EquiX system.  Product information consists of detailed properties or attributes about the product including which category (from the category file) the product belongs to.  Typical properties for a product include name, category, price, width, height, depth, weight, etc.  The properties that make sense for a product vary from category to category.  When providing properties for a product only include the properties that make sense for the product's type.
+The products file is used to provide product information to the EquiX system.  Product information consists of detailed properties or attributes about the product including which category (from the category file) the product belongs to.  Typical properties for a product include name, category, price, description, width, height, depth, weight, etc.  The properties that make sense for a product vary from category to category.  When providing properties for a product only include the properties that make sense for the product's type.
+
+#### Product Description property in HTML
+The product description is a very important property.  If possible, please provide your product description in HTML (i.e. exact same markup as contained on your web-site)
 
 #### Example:
 The following example consists of 2 products: one for each of the child categories from the above categories files example.  Note that the properties specified for the two products are different because they belong to different categories and different properties are required to adequately describe the products.
