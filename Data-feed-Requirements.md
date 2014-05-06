@@ -23,6 +23,7 @@ The category file is used to provide category information.  Categories are typic
 The following example consists of 3 categories: 1 root category and 2 child categories of the root.
 
 ```
+**CategoryID, Field, Value**
 cat1, name, Root Category
 cat2, name, Child 1
 cat2, parent, cat1
@@ -40,6 +41,7 @@ The product description is a very important property.  If possible, please provi
 The following example consists of 2 products: one for each of the child categories from the above categories files example.  Note that the properties specified for the two products are different because they belong to different categories and different properties are required to adequately describe the products.
 
 ```
+**ProductID, Field, Value**
 product1, name, Gas Range
 product1, category, cat1
 product1, price, 17.34
