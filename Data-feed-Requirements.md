@@ -59,8 +59,6 @@ product2, description, Swivel seat with back
 #### Additional Fields Required
 In addition to specific properties of the product like dimensions, power ratings, etc., every product must include the following:
 
-```
-units of sale (UOS), expressed as a decimal (e.g., the quoted price is per 12 (dozen), or per 1 (each))
-URL for the image associated with the product
-URL for the catalog page associated with the product
-```
+* units of sale (UOS), expressed as a decimal (e.g., the quoted price is per 12 (dozen), or per 1 (each))
+* URL for the image associated with the product
+* URL for the catalog page associated with the product
