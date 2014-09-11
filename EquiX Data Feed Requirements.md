@@ -34,6 +34,8 @@ cat3, parent, cat1
 ### Products file
 The products file is used to provide product information to the EquiX system.  Product information consists of detailed properties or attributes about the product including which category (from the category file) the product belongs to.  Typical properties for a product include name, category, price, description, width, height, depth, weight, etc.  The properties that make sense for a product vary from category to category.  When providing properties for a product only include the properties that make sense for the product's type.
 
+Please note: the more structured the data provided by the vendor, the more accurate the EquiX system can be in matching lost items.  This feature was designed to enable vendors respond to quote requests faster and more accurately.
+
 #### Product Description property in HTML
 The product description is a very important property.  If possible, please provide your product description in HTML (i.e. exact same markup as contained on your web-site)
 
@@ -59,14 +61,13 @@ product2, description, Swivel seat with back
 #### Additional Fields Required
 In addition to specific properties (e.g., dimensions, power ratings, etc.), every product must include the following fields:
 
-* units of sale (UOS), expressed as a decimal (e.g., the quoted price is per 12 (dozen), or per 1 (each));
+* units of sale (UOS), expressed as an integer (e.g., the quoted price is per 12 (dozen), or per 1 (each));
 * URL for an image of the product; and
-* URL for the vendor's catalog webpage for the product
+* URL for the vendor's catalog webpage for the product.
 
 #### Note on Pricing
 Please quote prices in the data file as follows:
 
-* Prices should NOT include sales tax.  EquiX will estimate and add that on depending on the location of the loss.
+* Prices should NOT include sales tax.  EquiX will estimate and add tax based on the location of the loss.
 * Prices should NOT include shipping, as that depends on the quantity of products ordered from the vendor.
 * Prices MUST NOT BE HIGHER than those quoted on the vendor's website.  The point of EquiX is to estimate an item's fair market value, and if adjusters and/or claimants find a lower price on the website, it will cause confusion and reduce adjusters' incentive to use EquiX (and forward business to our vendor partners).
-
