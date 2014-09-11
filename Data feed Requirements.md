@@ -57,8 +57,16 @@ product2, description, Swivel seat with back
 ```
 
 #### Additional Fields Required
-In addition to specific properties of the product like dimensions, power ratings, etc., every product must include the following:
+In addition to specific properties (e.g., dimensions, power ratings, etc.), every product must include the following fields:
 
-* units of sale (UOS), expressed as a decimal (e.g., the quoted price is per 12 (dozen), or per 1 (each))
-* URL for the image associated with the product
-* URL for the catalog page associated with the product
+* units of sale (UOS), expressed as a decimal (e.g., the quoted price is per 12 (dozen), or per 1 (each));
+* URL for an image of the product; and
+* URL for the vendor's catalog webpage for the product
+
+#### Note on Pricing
+Please quote prices in the data file as follows:
+
+* Prices should NOT include sales tax.  EquiX will estimate and add that on depending on the location of the loss.
+* Prices should NOT include shipping, as that depends on the quantity of products ordered from the vendor.
+* Prices MUST NOT BE HIGHER than those quoted on the vendor's website.  The point of EquiX is to estimate an item's fair market value, and if adjusters and/or claimants find a lower price on the website, it will cause confusion and reduce adjusters' incentive to use EquiX (and forward business to our vendor partners).
+
