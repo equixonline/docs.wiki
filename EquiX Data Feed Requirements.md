@@ -19,6 +19,8 @@ Boolean data consists of simple true/false, 0/1, yes/no data.
 ### Category file
 The category file is used to provide category information.  Categories are typically arranged into a parent/child tree structure.  The typical information specified for a category is its name and parent-category.  If a category doesn't have a parent category (i.e. it's a 'root' category) then no parent-category property is specified.
 
+Each parent and child category must have a unique identifier code to avoid confusion with similar natural names.
+
 #### Example:
 The following example consists of 3 categories: 1 root category and 2 child categories of the root.
 
