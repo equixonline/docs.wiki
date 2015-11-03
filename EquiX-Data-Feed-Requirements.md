@@ -64,6 +64,7 @@ product2, description, Swivel seat with back
 In addition to specific properties (e.g., dimensions, power ratings, etc.), every product must include the following fields:
 
 * units of sale (UOS), expressed as an integer (e.g., the quoted price is per 12 (dozen), or per 1 (each));
+* fractional case (FC), a 0/1 flag which indicates whether the item is sold in only whole cases (e.g., only sold in whole cases of a dozen, FC = 0) or whether it is sold in "fractional" cases (e.g., will the vendor will break cases and sell 8 out of a case of 12, FC = 1);
 * URL for an image of the product; and
 * URL for the vendor's catalog webpage for the product.
 
