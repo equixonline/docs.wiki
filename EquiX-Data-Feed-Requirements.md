@@ -4,7 +4,7 @@ Vendor category and product information is imported into the EquiX system using 
 ### Category File
 The category file enables EquiX to map a vendor's category tree structure.  The headers of the file must be "id", "name", and "parent", with the category code, category name and parent category code listed in order.  
 
-If a category doesn't have a parent category (i.e. it's a 'root' category) then no parent-category property is specified.  Each parent and child category must have a unique identifier code to avoid confusion with similar natural names.
+If a category doesn't have a parent category (i.e. it's a "root" category) then no parent-category property is specified.  Each parent and child category must have a unique identifier code to avoid confusion with similar natural names.
 
 #### Category File Example
 
