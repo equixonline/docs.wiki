@@ -46,8 +46,8 @@ KIK-B40, material, leather
 KIK-B40, sole material, rubber
 KIK-B40, uos, 1
 KIK-B40, fc, 0
-KIK-B40, url, www.merchant.com/products/product1.html
-KIK-B40, image, www.merchant.com/image/product1.jpg
+KIK-B40, url, www.merchant.com/products/kik-b40.html
+KIK-B40, image, www.merchant.com/image/kik-b40.jpg
 ACM-KL440, name, Acme Seating KL440 Swivel Bar Stool
 ACM-KL440, brand, Acme Seating
 ACM-KL440, model, KL440
@@ -58,8 +58,8 @@ ACM-KL440, description, Swivel seat with back, wood frame, vinyl seat.  Sold in 
 ACM-KL440, price, 149.99
 ACM-KL440, uos, 4
 ACM-KL440, fc, 0
-ACM-KL440, url, www.merchant.com/products/product2.html
-ACM-KL440, image, www.merchant.com/image/product2.jpg
+ACM-KL440, url, www.merchant.com/products/acm-kl440.html
+ACM-KL440, image, www.merchant.com/image/acm-kl440.jpg
 ```
 
 ### Property Value Data Types
@@ -79,4 +79,4 @@ Please quote prices in the data file as follows:
 
 * Prices should NOT include sales tax.  EquiX will estimate and add tax based on the location of the loss.
 * Prices should NOT include shipping, as that depends on the quantity of products ordered from the vendor.
-* Prices MUST NOT BE HIGHER than those quoted on the vendor's website at the time of transmission.  The point of EquiX is to estimate an item's fair market value, and if adjusters and/or claimants find a significantly lower price on the website, it will cause confusion and reduce adjusters' incentive to use EquiX (and forward business to our vendor partners).
+* Prices should NOT BE HIGHER than those quoted on the vendor's website at the time of transmission.  The point of EquiX is to estimate an item's fair market value, and if adjusters and/or claimants find a significantly lower price on the website, it will cause confusion and reduce adjusters' incentive to use EquiX (and to forward business to our vendor partners).
