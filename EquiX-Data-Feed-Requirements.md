@@ -30,7 +30,7 @@ The product file is used to transmit product catalog details to the EquiX system
 * image, the URL for an image of the product; and
 * URL, the URL for the vendor's catalog webpage for the product.
 
-In addition to the above required fields, fields such as "width", "material", "wattage" or any other descriptive information relevant to each product help EquiX to create good product matches.  The more structured the data provided by the vendor, the more accurate the EquiX system can be in matching lost items.  This feature was designed to enable vendors to respond to quote requests faster and more accurately.
+In addition to the above required fields, fields such as "width", "material", "wattage" or any other descriptive information relevant to each product help EquiX to create good product matches.  The more structured the data provided by the vendor, the more accurately the EquiX system can match lost items from the vendor's catalog.
 
 #### Product File Example
 
