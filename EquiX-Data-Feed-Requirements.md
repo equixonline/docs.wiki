@@ -1,5 +1,5 @@
 ### Overview
-Vendor category and product information is imported into the EquiX system using normal flat text files.  Two types of files are supported: category and product.  The preferred format for these two files is identical and consists of a simple delimited file (CSV) of 3 columns each.
+Vendor category and product information is imported into the EquiX system using normal flat text files in a comma-separated format (CSV).  Two types of files are needed to read a vendor's catalog data: category and product.
 
 ### Category File
 The category file enables EquiX to map a vendor's category tree structure.  The headers of the file must be "id", "name", and "parent", with the category code, category name and parent category code listed in order.  
@@ -52,10 +52,12 @@ ACM-KL440, name, Acme Seating KL440 Swivel Bar Stool
 ACM-KL440, brand, Acme Seating
 ACM-KL440, model, KL440
 ACM-KL440, category, 2010
-ACM-KL440, material, wood
-ACM-KL440, seat height, 24"
-ACM-KL440, description, Swivel seat with back, wood frame, vinyl seat.  Sold in sets of 4.
 ACM-KL440, price, 149.99
+ACM-KL440, description, Sturdy bar stool with a wood frame and vinyl seat.  Sold in sets of 4.
+ACM-KL440, material, wood
+ACM-KL440, height, 24"
+ACM-KL440, depth, 10"
+ACM-KL440, width, 14"
 ACM-KL440, uos, 4
 ACM-KL440, fc, 0
 ACM-KL440, url, www.merchant.com/products/acm-kl440.html
