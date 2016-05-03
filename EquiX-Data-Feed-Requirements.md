@@ -1,10 +1,10 @@
 ### Overview
 Vendor category and product information is imported into the EquiX system using normal flat text files.  Two types of files are supported: category and product.  The preferred format for these two files is identical and consists of a simple delimited file (CSV) of 3 columns each.
 
-### Category file
-The category file enables EquiX to map a vendor's category tree structure.  The typical information specified for a category is its name and parent-category.  If a category doesn't have a parent category (i.e. it's a 'root' category) then no parent-category property is specified.
+### Category File
+The category file enables EquiX to map a vendor's category tree structure.  The headers of the file must be "id", "name", and "parent", with the category code, category name and parent category code listed in order.  
 
-The headers of the file must be "id", "name", and "parent", with the category code, category name and parent category code listed in order.  Each parent and child category must have a unique identifier code to avoid confusion with similar natural names.
+If a category doesn't have a parent category (i.e. it's a 'root' category) then no parent-category property is specified.  Each parent and child category must have a unique identifier code to avoid confusion with similar natural names.
 
 #### Category File Example
 
@@ -17,11 +17,8 @@ id, name, parent
 2010, Bar Stools, 2000
 ```
 
-### Products file
-The products file is used to transmit product information to the EquiX system.  Product information consists of detailed properties or attributes about the product including which category (from the category file) the product belongs to.  The properties that make sense for a product vary from category to category.  When providing properties for a product only include the properties that make sense for the product's type.
-
-#### Fields Required
-Every product must include the following fields:
+### Product File
+The product file is used to transmit product catalog details to the EquiX system.  Every product must include the following fields:
 
 * brand, the product's manufacturer
 * model, the merchant's model number
@@ -33,36 +30,36 @@ Every product must include the following fields:
 * image, the URL for an image of the product; and
 * URL, the URL for the vendor's catalog webpage for the product.
 
-In addition to the above required fields, fields such as "width", "material", "wattage" or any other descriptive information relevant to each product are especially useful for EquiX to create good product matches.  The more structured the data provided by the vendor, the more accurate the EquiX system can be in matching lost items.  This feature was designed to enable vendors to respond to quote requests faster and more accurately.
+In addition to the above required fields, fields such as "width", "material", "wattage" or any other descriptive information relevant to each product help EquiX to create good product matches.  The more structured the data provided by the vendor, the more accurate the EquiX system can be in matching lost items.  This feature was designed to enable vendors to respond to quote requests faster and more accurately.
 
 #### Product File Example
 
 ```
 ProductID, Property, Value
-KIK-B402, name, Kickers B40-2 Men's Brown Leather Sandal
-KIK-B402, brand, Kickers Shoes
-KIK-B402, model, B40-2
-KIK-B402, category, 1010
-KIK-B402, price, 47.34
-KIK-B402, description, Men's black leather sandal with rubber sole.
-KIK-B402, material, leather
-KIK-B402, sole material, rubber
-KIK-B402, uos, 1
-KIK-B402, fc, 0
-KIK-B402, url, www.merchant.com/products/product1.html
-KIK-B402, image, www.merchant.com/image/product1.jpg
-AC-KL440, name, Acme Seating KL440 Swivel Bar Stool
-ACMKL440, brand, Acme Seating
-ACMKL440, model, KL440
-ACMKL440, category, 2010
-ACMKL440, material, wood
-ACMKL440, seat height, 24"
-ACMKL440, description, Swivel seat with back, wood frame, vinyl seat.  Sold in sets of 4.
-ACMKL440, price, 149.99
-ACMKL440, uos, 4
-ACMKL440, fc, 0
-ACMKL440, url, www.merchant.com/products/product2.html
-ACMKL440, image, www.merchant.com/image/product2.jpg
+KIK-B40, name, Kickers B40 Men's Brown Leather Sandal
+KIK-B40, brand, Kickers Shoes
+KIK-B40, model, B40
+KIK-B40, category, 1010
+KIK-B40, price, 47.34
+KIK-B40, description, Men's black leather sandal with rubber sole.
+KIK-B40, material, leather
+KIK-B40, sole material, rubber
+KIK-B40, uos, 1
+KIK-B40, fc, 0
+KIK-B40, url, www.merchant.com/products/product1.html
+KIK-B40, image, www.merchant.com/image/product1.jpg
+ACM-KL440, name, Acme Seating KL440 Swivel Bar Stool
+ACM-KL440, brand, Acme Seating
+ACM-KL440, model, KL440
+ACM-KL440, category, 2010
+ACM-KL440, material, wood
+ACM-KL440, seat height, 24"
+ACM-KL440, description, Swivel seat with back, wood frame, vinyl seat.  Sold in sets of 4.
+ACM-KL440, price, 149.99
+ACM-KL440, uos, 4
+ACM-KL440, fc, 0
+ACM-KL440, url, www.merchant.com/products/product2.html
+ACM-KL440, image, www.merchant.com/image/product2.jpg
 ```
 
 ### Property Value Data Types
