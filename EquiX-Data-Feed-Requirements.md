@@ -66,19 +66,16 @@ ACMKL440, image, www.merchant.com/image/product2.jpg
 ```
 
 ### Property Value Data Types
-4 types of property values are currently supported: string, integer, decimal, and boolean.  The integer and decimal types additionally support the specification of a units designator (i.e. inches, pounds, MHz, etc.)
+The EquiX system recognizes data in string, integer/decimal, and Boolean formats.
 
 #### String
-String data consists of an arbitrary sequence of characters.  Full-text searches are typically applied to this type of data.
+String data consists of text data and can contain numbers and letters.
 
-#### Integer
-Integer data represents whole, non-fractional data.  Integer data can be either positive or negative.  A unit designator can also accompany integer data (i.e. 10", 10 ft, 10 lb, etc.)  The system automatically recognizes standard unit names and abbreviations.
-
-#### Decimal
-Decimal data are strongly preferred to fractions, and can be either positive or negative.  A unit designator can also accompany decimal data (i.e. 10.25", 55.25 lbs, 3.7GHz, etc.).
+#### Integer/Decimal
+Decimal data are strongly preferred to fractions (e.g., 10.5 is better than 10-1/2).  Integers and decimals and can be either positive or negative.  A unit designator can also accompany integer or decimal values (e.g., 8", 55.25 lbs, 3.7GHz, etc.).  EquiX automatically recognizes standard unit names and abbreviations.
 
 #### Boolean
-Boolean data consists of simple true/false, 0/1, yes/no data.
+Boolean data can be true/false, 1/0, or yes/no.
 
 ### Note on Pricing
 Please quote prices in the data file as follows:
