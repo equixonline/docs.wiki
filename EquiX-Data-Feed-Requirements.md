@@ -6,7 +6,7 @@ The category file enables EquiX to map a vendor's category tree structure.  The 
 
 The headers of the file must be "id", "name", and "parent", with the category code, category name and parent category code listed in order.  Each parent and child category must have a unique identifier code to avoid confusion with similar natural names.
 
-#### Category File Example:
+#### Category File Example
 
 ```
 id, name, parent
@@ -35,8 +35,7 @@ Every product must include the following fields:
 
 In addition to the above required fields, fields such as "width", "material", "wattage" or any other descriptive information relevant to each product are especially useful for EquiX to create good product matches.  The more structured the data provided by the vendor, the more accurate the EquiX system can be in matching lost items.  This feature was designed to enable vendors to respond to quote requests faster and more accurately.
 
-#### Product File Example:
-The following example consists of 2 products: one for each of the child categories from the above categories files example.  Note that the properties specified for the two products are different because they belong to different categories and different properties are required to describe each product.
+#### Product File Example
 
 ```
 ProductID, Property, Value
