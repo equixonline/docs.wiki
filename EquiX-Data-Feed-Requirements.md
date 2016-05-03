@@ -56,8 +56,8 @@ ACM-KL440, price, 149.99
 ACM-KL440, description, Sturdy, with wood frame, vinyl seat.  Sold in set of 4.
 ACM-KL440, material, wood
 ACM-KL440, height, 24"
-ACM-KL440, depth, 10"
-ACM-KL440, width, 14"
+ACM-KL440, diameter, 10"
+ACM-KL440, swivel, yes
 ACM-KL440, uos, 4
 ACM-KL440, fc, 0
 ACM-KL440, url, www.merchant.com/products/acm-kl440.html
