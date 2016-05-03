@@ -53,7 +53,7 @@ ACM-KL440, brand, Acme Seating
 ACM-KL440, model, KL440
 ACM-KL440, category, 2010
 ACM-KL440, price, 149.99
-ACM-KL440, description, Sturdy bar stool with a wood frame and vinyl seat.  Sold in sets of 4.
+ACM-KL440, description, Sturdy, with wood frame, vinyl seat.  Sold in set of 4.
 ACM-KL440, material, wood
 ACM-KL440, height, 24"
 ACM-KL440, depth, 10"
