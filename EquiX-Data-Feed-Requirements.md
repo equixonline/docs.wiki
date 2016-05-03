@@ -33,7 +33,7 @@ Every product must include the following fields:
 * image, the URL for an image of the product; and
 * URL, the URL for the vendor's catalog webpage for the product.
 
-In addition to the above required fields, fields such as "width", "material", "wattage" or any other descriptive information relevant to each product are especially useful for EquiX to create good product matches.  The more structured the data provided by the vendor, the more accurate the EquiX system can be in matching lost items.  This feature was designed to enable vendors respond to quote requests faster and more accurately.
+In addition to the above required fields, fields such as "width", "material", "wattage" or any other descriptive information relevant to each product are especially useful for EquiX to create good product matches.  The more structured the data provided by the vendor, the more accurate the EquiX system can be in matching lost items.  This feature was designed to enable vendors to respond to quote requests faster and more accurately.
 
 #### Product File Example:
 The following example consists of 2 products: one for each of the child categories from the above categories files example.  Note that the properties specified for the two products are different because they belong to different categories and different properties are required to describe each product.
