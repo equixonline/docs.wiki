@@ -4,7 +4,7 @@ Vendor category and product information is imported into the EquiX system using 
 ### Category File
 The category file enables EquiX to map a vendor's category tree structure.  The headers of the file must be "id", "name", and "parent", with the category code, category name and parent category code listed in order.  
 
-If a category doesn't have a parent category (i.e. it's a "root" category) then no parent-category property is specified.  Each parent and child category must have a unique identifier code to avoid confusion with similar natural names.
+If a category doesn't have a parent category (because it's a "root" category) then no parent-category property is specified.  Each parent and child category must have a unique identifier code to avoid confusion with similar natural names.
 
 #### Category File Example
 
@@ -25,7 +25,7 @@ The product file is used to transmit product catalog details to the EquiX system
 * name, the catalog title of the product
 * price, excluding sales tax and shipping
 * description, the text description of the product.  If possible, please provide product descriptions in HTML.
-* units of sale (UOS), expressed as an integer (e.g., the quoted price is per 12 (dozen), or per 1 (each));
+* units of sale (UOS), expressed as an integer (e.g., if the quoted price is $100 per dozen, UOS = 12);
 * fractional case (FC), a 0/1 flag which indicates whether the item is sold in only whole cases (e.g., only sold by the dozen, so FC = 0) or whether it is sold in "fractional" cases (e.g., will the vendor will break cases and sell 8 out of a case of 12, so FC = 1);
 * image, the URL for an image of the product; and
 * URL, the URL for the vendor's catalog webpage for the product.
