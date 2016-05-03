@@ -25,8 +25,8 @@ The product file is used to transmit product catalog details to the EquiX system
 * name, the catalog title of the product
 * price, excluding sales tax and shipping
 * description, the text description of the product.  If possible, please provide product descriptions in HTML.
-* units of sale (UOS), expressed as an integer (e.g., if the quoted price is $100 per dozen, UOS = 12);
-* fractional case (FC), a 0/1 flag which indicates whether the item is sold in only whole cases (e.g., only sold by the dozen, so FC = 0) or whether it is sold in "fractional" cases (e.g., will the vendor will break cases and sell 8 out of a case of 12, so FC = 1);
+* units of sale (UOS), expressed as an integer (e.g., if the quoted price is $100/dozen, UOS = 12);
+* fractional case (FC), a 0/1 flag which indicates whether the item is sold in only whole cases (e.g., only sold by the dozen, so FC = 0) or in "fractional" cases (e.g., vendor will sell 8 out of a case of 12, so FC = 1);
 * image, the URL for an image of the product; and
 * URL, the URL for the vendor's catalog webpage for the product.
 
